@@ -1,0 +1,22 @@
+{
+ "name": "Rechenfläche",
+ "short_name": "Rechenfläche",
+ "lang": "de",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#cfd8e3",
+ "theme_color": "#1b3a63",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
