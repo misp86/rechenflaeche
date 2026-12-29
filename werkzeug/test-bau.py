@@ -49,6 +49,10 @@ t('<div id="tl"></div></nav>', '<div id="tl"></div><b id="tst">TEST</b></nav>')
 # Modul Buchaufgaben
 t('</style><style id="prs">', (W / 'aufgaben.css').read_text('utf-8') + '</style><style id="prs">')
 t('</div>\n<div id="km" hidden', (W / 'aufgaben.html').read_text('utf-8') + '</div>\n<div id="km" hidden')
+# Kettensymbol neben Rückgängig, geteilte Ansicht im Lösungsheft
+t('<button id="redo" aria-label="Wiederholen"><svg width="24" height="24" viewBox="0 0 24 24"><path d="m16 5 4 4-4 4M20 9H10a5 5 0 0 0 0 10h3"/></svg></button>', '<button id="redo" aria-label="Wiederholen"><svg width="24" height="24" viewBox="0 0 24 24"><path d="m16 5 4 4-4 4M20 9H10a5 5 0 0 0 0 10h3"/></svg></button><button id="kob" hidden aria-pressed="false"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3.3-3.3a4 4 0 0 0-5.7-5.7L12 6.3M14 10a4 4 0 0 0-5.7 0L5 13.3A4 4 0 0 0 10.7 19l1.3-1.3"/></svg></button>')
+t('const blattLay=()=>{const d=stOf(A,A.kp).d;', 'const blattLay=()=>{const d=!amNeben()&&stOf(A,A.kp).d;')
+t("LA='d'}if(stOf(A,A.kp).d){", "LA='d'}if(stOf(A,A.kp).d&&!amNeben()){")
 t('// ---------- Start\n', (W / 'aufgaben.js').read_text('utf-8') + (W / 'test-start.js').read_text('utf-8') + '// ---------- Start\n')
 t("ui=e=>e.target.closest('.lzs,#sr", "ui=e=>amUi(e)||e.target.closest('.lzs,#sr")
 t("e.target.closest('.lzs,#sr,#lz1,#cov,.pb,#pgb,#cf,#empty,#eb,.tl,#pk'))return;", "e.target.closest('.am,.lzs,#sr,#lz1,#cov,.pb,#pgb,#cf,#empty,#eb,.tl,#pk'))return;", 2)

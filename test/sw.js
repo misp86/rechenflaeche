@@ -1,5 +1,5 @@
 // Immer zuerst die neueste Version aus dem Netz, ohne Netz die gespeicherte
-const V='rftest-8 (29.12.2026 (51))',F=["./", "manifest.webmanifest", "../icon-192.png", "../atkinson-400.woff2", "../atkinson-700.woff2", "../caveat-400.woff2", "../caveat-700.woff2", "../caveat.woff2", "../courier-400.woff2", "../courier-700.woff2", "../lora-400.woff2", "../lora-700.woff2", "../patrick-400.woff2", "../pdf.min.js", "../pdf.worker.min.js"];
+const V='rftest-9 (29.12.2026 (51))',F=["./", "manifest.webmanifest", "../icon-192.png", "../atkinson-400.woff2", "../atkinson-700.woff2", "../caveat-400.woff2", "../caveat-700.woff2", "../caveat.woff2", "../courier-400.woff2", "../courier-700.woff2", "../lora-400.woff2", "../lora-700.woff2", "../patrick-400.woff2", "../pdf.min.js", "../pdf.worker.min.js"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(F.map(f=>new Request(f,{cache:'no-cache'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('rftest-')&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin||u.pathname.includes('/nextcloud-test/'))return;
