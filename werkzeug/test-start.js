@@ -1,0 +1,2 @@
+// ---------- Testversion: eigener, leerer Speicher
+const amStart=()=>inKarte('Testversion','Hier probierst du neue Funktionen aus. Diese Version hat einen eigenen, leeren Speicher. Deine echten Notizbücher sind hier nicht zu sehen und können hier nicht verändert werden.',inWahl([['Leer anfangen','Lege ein Klassenheft an und importiere dein Buch.',inZu],['Mit einer Kopie arbeiten','Sicherung laden, die du in der normalen Rechenfläche gespeichert hast. Sie belegt den Platz noch einmal.',()=>{inZu();$('res').click()}]]));
