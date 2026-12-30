@@ -21,7 +21,7 @@ def t(alt, neu, n=1):
 
 # Getrennter Speicher
 t('localStorage.karo_n', 'localStorage.rftest_n', 4)
-t('localStorage.karo_u', 'localStorage.rftest_u', 2)
+t('localStorage.karo_u', 'localStorage.rftest_u', 4)
 t("localStorage.removeItem('karo_u')", "localStorage.removeItem('rftest_u')", 2)
 t("localStorage.removeItem('karo_n')", "localStorage.removeItem('rftest_n')", s.count("localStorage.removeItem('karo_n')"))
 t('localStorage.karo', 'localStorage.rftest', 2)
