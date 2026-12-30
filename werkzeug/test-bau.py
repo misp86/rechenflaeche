@@ -40,7 +40,7 @@ t("'Rechenflaeche-Sicherung-'", "'Rechenflaeche-Test-Sicherung-'")
 # Gemeinsame Dateien liegen eine Ebene höher
 s = re.sub(r'url\(([a-z]+(?:-\d+)?\.woff2)\)', r'url(../\1)', s)
 t('src="pdf.min.js"', 'src="../pdf.min.js"')
-t("workerSrc='pdf.worker.min.js'", "workerSrc='../pdf.worker.min.js'", 2)
+t("workerSrc='pdf.worker.min.js'", "workerSrc='../pdf.worker.min.js'", 3)
 t('href="LIZENZEN.txt"', 'href="../LIZENZEN.txt"')
 t('href="nextcloud-test/"', 'href="../nextcloud-test/"')
 t('href="icon-192.png"', 'href="../icon-192.png"', 2)
