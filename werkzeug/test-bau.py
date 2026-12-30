@@ -29,7 +29,7 @@ t("ORT='karo_nc',MERK='karo_ncc',ROOT='Rechenflaeche'", "ORT='rftest_nc',MERK='r
 t("e.key==='karo_nc'", "e.key==='rftest_nc'")
 t("locks.request('karo_nc'", "locks.request('rftest_nc'")
 t("locks.request('karo_ord'", "locks.request('rftest_ord'")
-t("indexedDB.open('karo',3)", "indexedDB.open('rftest',3)")
+t("indexedDB.open('karo',4)", "indexedDB.open('rftest',4)")
 t("indexedDB.open('karo_v',2)", "indexedDB.open('rftest_v',2)")
 t("indexedDB.open('karo_o',1)", "indexedDB.open('rftest_o',1)")
 t("new BroadcastChannel('karo')", "new BroadcastChannel('rftest')")
