@@ -46,7 +46,7 @@ t('href="nextcloud-test/"', 'href="../nextcloud-test/"')
 t('href="icon-192.png"', 'href="../icon-192.png"', 2)
 t('<title>Rechenfläche</title>', '<title>Rechenfläche TEST</title><meta name="robots" content="noindex">')
 t('Version ' + grund + '.', f'Testversion {NR}, aufgebaut auf Version {grund}.')
-t('<div id="tl"></div></nav>', '<div id="tl"></div><b id="tst">TEST</b></nav>')
+t('<div id="tl"></div>', '<div id="tl"></div><b id="tst">TEST</b>')
 
 # Das Modul Buchaufgaben ist hier von Anfang an eingeschaltet, der Umzug entfällt
 t('const TST=false', 'const TST=true')
