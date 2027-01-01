@@ -8,7 +8,7 @@ Digitales Karoblatt für den Unterricht: Stift, Bleistift, Marker, Geodreieck, Z
 - Der Browser kann Daten löschen. Deshalb regelmäßig im Menü „Einstellungen > Speicher > Gesamte Sicherung speichern“ nutzen.
 - Nach dem ersten Aufruf startet die Seite auch ohne Internet.
 
-Version 01.01.2027 (109)
+Version 01.01.2027 (110)
 
 ## Verwendete Bausteine
 - pdf.js 3.11.174, Mozilla, Apache License 2.0
